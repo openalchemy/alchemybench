@@ -1,0 +1,4 @@
+# Hashed evidence must be byte-identical on every checkout: no line-ending conversion.
+fixtures/** -text
+schemas/*.json -text
+profiles/*.yaml -text

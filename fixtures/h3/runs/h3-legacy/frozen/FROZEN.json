@@ -1,0 +1,11 @@
+{
+  "plan": "experiment.yaml",
+  "plan_sha256": "075c32c8c6e3a4b33926278b3b1930dd1a3913b2abaa99b4678c1e773578df78",
+  "files": {
+    "experiment.yaml": "075c32c8c6e3a4b33926278b3b1930dd1a3913b2abaa99b4678c1e773578df78",
+    "cases/H3.yaml": "5d01ebbcdca43feab38ebdfdf1529fd47f3d61f5d0031cff383110052c409689"
+  },
+  "profiles": {
+    "legacy-h3-576x1024-24fps-1433f-v1": "b2b994ffc09a076ab1bb6fd3a7f99acec5ed2163a2151e1da081f6ce21c003d7"
+  }
+}

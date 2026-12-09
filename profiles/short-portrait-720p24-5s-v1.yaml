@@ -1,0 +1,13 @@
+id: short-portrait-720p24-5s-v1
+kind: delivery
+status: active
+width: 720
+height: 1280
+fps: 24
+frames: 120
+duration_s: 5.0
+orientation: portrait
+description: Portrait short clip; grouped separately
+tolerance: {frames: 0, duration_s: 0.05}
+audio: optional
+conversion: null   # a delivery conversion must be predeclared here (resize, audio mux, codec) and is timed in E2E

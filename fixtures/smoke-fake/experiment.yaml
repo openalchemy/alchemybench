@@ -1,0 +1,58 @@
+# SMOKE plan for the FAKE adapter. Exercises success, OOM, timeout and invalid-output
+# paths without a GPU. Every number it produces is simulated and labelled fake.
+experiment_id: smoke-fake-001
+protocol_version: 0.1.0
+dataset_revision: synthetic-fixture-1
+comparison_class: controlled
+publication_target: none
+reader_question: null
+editorial_owner: null
+hypothesis: "FAKE: the fake adapter's cfg-b is simulated faster than cfg-a (pipeline test only)."
+frozen: true
+frozen_at: "2026-12-08T00:00:00Z"
+record_origin: runner
+execution:
+  adapter: fake
+  timeout_s: 900
+  order: {strategy: interleaved_blocks, random_seed: 7}
+profile_id: short-delivery-720p24-5s-v1
+baseline_config: cfg-a
+configs:
+  - id: cfg-a
+    label: "FAKE baseline (int8)"
+    parameters: {dit_precision: int8, steps: 6, attention: sdpa}
+    adapter_options:
+      fake:
+        mode: success
+        mode_by_attempt: {"SYN02/42/1": invalid_output}
+        elapsed_s: 40.0
+        elapsed_step_s: 0.5
+        peak_vram_gib: 18.0
+        power_w: 300.0
+  - id: cfg-b
+    label: "FAKE candidate (nvfp4)"
+    parameters: {dit_precision: nvfp4, steps: 6, attention: sdpa}
+    adapter_options:
+      fake:
+        mode: success
+        mode_by_attempt: {"SYN02/42/2": oom, "SYN01/42/2": timeout}
+        elapsed_s: 32.0
+        elapsed_step_s: 0.5
+        peak_vram_gib: 14.0
+        power_w: 280.0
+cases:
+  - {id: SYN01, manifest: cases/SYN01.yaml}
+  - {id: SYN02, manifest: cases/SYN02.yaml}
+seeds: [42]
+repeats: {warmup: 1, measured: 3, quality_repeat: 0}
+timing_boundary: client_e2e
+metrics:
+  primary: [elapsed_s, rtf, render_fps, peak_vram_gib, gpu_energy_wh]
+  quality: [subject_consistency, background_consistency, motion_smoothness, dynamic_degree, aesthetic_quality, imaging_quality]
+evaluators:
+  vbench-custom: {revision: null}   # not pinned: VBench not installed
+quality_gates: "none (no calibrated automatic gates; raw metrics + human rubric only)"
+budget: {gpu_hours: 0, gpu_hour_price: null, currency: USD}
+exclusions: []
+amendments: []
+disclosures: []

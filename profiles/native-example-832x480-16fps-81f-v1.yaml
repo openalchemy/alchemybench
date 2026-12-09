@@ -1,0 +1,15 @@
+# EXAMPLE of the native-{model}-{rev} pattern (spec p.4). Not tied to a real model run.
+# 832x480 is NOT exact 16:9; it is recorded as native, never as equivalent to 854x480.
+id: native-example-832x480-16fps-81f-v1
+kind: native
+status: example
+width: 832
+height: 480
+fps: 16
+frames: 81
+duration_s: 5.0625
+orientation: landscape
+description: "Template for a model-native profile. Copy to native-{model}-{rev}.yaml with the model's actual size/fps/frames."
+tolerance: {frames: 0, duration_s: 0.05}
+audio: optional
+conversion: null

@@ -1,0 +1,13 @@
+id: long-delivery-576p24-60s-v1
+kind: delivery
+status: active
+width: 576
+height: 1024
+fps: 24
+frames: 1440
+duration_s: 60.0
+orientation: portrait
+description: Long singing / performance
+tolerance: {frames: 0, duration_s: 0.05}
+audio: optional
+conversion: null   # a delivery conversion must be predeclared here (resize, audio mux, codec) and is timed in E2E

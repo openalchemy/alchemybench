@@ -1,0 +1,21 @@
+# SYNTHETIC case for CI / fake-adapter runs only. Not part of the golden dataset.
+id: SYN01
+track: synthetic
+status: synthetic
+asset_revision: 1
+input:
+  image_uri: null
+  audio_uri: null
+  prompt: "SYNTHETIC TEST PROMPT 1: a red cube rotates slowly on a grey table, fixed camera."
+  sha256s:
+    prompt: 0b08bf0faeedd62edfee485f3934035827d547ad6298cd93ffe9eddfd125f127
+rights:
+  owner: OpenAlchemy (synthetic text written for this repository)
+  license: CC0-1.0
+  consent: not applicable (no people, no third-party media)
+  public_release: true
+requirements: {subject_count: 1, camera: fixed_frontal}
+profile_ids: [short-delivery-720p24-5s-v1]
+seeds: [42, 123, 2026]
+applicable_metrics: [subject_consistency, background_consistency, motion_smoothness, dynamic_degree, aesthetic_quality, imaging_quality]
+qa_rubric: v0.1

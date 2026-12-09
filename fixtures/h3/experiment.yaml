@@ -1,0 +1,59 @@
+# LEGACY experiment: values reported for the H3 long singing clip before this bench existed.
+# Source of truth for the numbers: openalchemy/website main efef8c8,
+#   app/[locale]/lab/[slug]/page.tsx (H3_BENCHMARK_RUNS) and lib/blog.ts (tag: Experiment).
+# Implementation Spec v0.1 p.9 lists Flash INT8 as ~379.93 s "reconstructed"; the article
+# lists 380.06 s. Neither is chosen here: the value is recorded as disputed (null + both candidates).
+experiment_id: h3-legacy
+protocol_version: 0.1.0
+dataset_revision: legacy-h3-1
+comparison_class: optimized
+publication_target: experiment
+reader_question: "Which HyperFlow / Tela setup renders a 60-second two-person singing clip fastest on one RTX 5090 while holding the shot?"
+editorial_owner: null
+hypothesis: "Legacy record (not pre-registered): render time differs across six Flash/Tela configurations on one clip."
+frozen: true
+frozen_at: "2026-12-08T00:00:00Z"
+record_origin: legacy_import
+execution:
+  adapter: legacy
+profile_id: legacy-h3-576x1024-24fps-1433f-v1
+baseline_config: flash-int8
+comparisons:
+  - {baseline: flash-int8, candidate: flash-nvfp4, note: "per the article only the transformer checkpoint changed (INT8 ConvRot -> community NVFP4 W4A4)"}
+  - {baseline: flash-nvfp4, candidate: tela-t8-fp4, note: "different runtime and workflow: optimized comparison, not one factor"}
+  - {baseline: tela-t8-fp4, candidate: tela-t8-a8, note: "same 4-bit weights; activations/attention FP4 vs A8/FP8"}
+  - {baseline: tela-b15-auto, candidate: tela-b15-v3, note: "sigma schedule Auto vs V3"}
+configs:
+  - id: flash-int8
+    label: "Flash INT8 6"
+    parameters: {runtime: comfyui-hyperflow-flash, mode: FL2VA, steps: 6, transformer: int8-convrot, attention: sol-attn, vae: fp16-video-vae, segments: 4}
+  - id: flash-nvfp4
+    label: "Flash NVFP4 6"
+    parameters: {runtime: comfyui-hyperflow-flash, mode: FL2VA, steps: 6, transformer: nvfp4-w4a4-community, attention: sol-attn, vae: fp16-video-vae, segments: 4}
+  - id: tela-t8-fp4
+    label: "Tela Turbo 8 / FP4"
+    parameters: {runtime: tela, checkpoint: sfumato-minimax-h3-fl2va-nvfp4, lora: lightx2v-8step, steps: 8, dit: nvfp4, attention: fp4, spark: true, teacache: false}
+  - id: tela-t8-a8
+    label: "Tela Turbo 8 / A8"
+    parameters: {runtime: tela, checkpoint: sfumato-minimax-h3-fl2va-nvfp4, lora: lightx2v-8step, steps: 8, dit: w4a8, attention: fp8, spark: true, teacache: false}
+  - id: tela-b15-auto
+    label: "Tela Base 15 / Auto"
+    parameters: {runtime: tela, checkpoint: sfumato-minimax-h3-fl2va-nvfp4, lora: null, steps: 15, dit: nvfp4, attention: fp4, sigma_schedule: auto, spark: true, teacache: false}
+  - id: tela-b15-v3
+    label: "Tela Base 15 / V3"
+    parameters: {runtime: tela, checkpoint: sfumato-minimax-h3-fl2va-nvfp4, lora: null, steps: 15, dit: nvfp4, attention: fp4, sigma_schedule: v3, spark: true, teacache: false}
+cases:
+  - {id: H3, manifest: cases/H3.yaml}
+seeds: [42]
+repeats: {warmup: 0, measured: 1, quality_repeat: 0}
+timing_boundary: legacy_reported
+metrics:
+  primary: [elapsed_s, rtf, render_fps, peak_vram_gib]
+  quality: []
+evaluators: {}
+quality_gates: "none; no automatic quality data exists for these outputs"
+budget: {gpu_hours: null, gpu_hour_price: null, currency: null}
+exclusions:
+  - "15.08-second screening run of four Tela sigma schedules (mentioned in the article) is not imported: different clip length/profile."
+amendments: []
+disclosures: []   # to be completed by the editorial owner before any publication

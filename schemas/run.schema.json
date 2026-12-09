@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openalchemy.io/schemas/alchemybench/run-0.1.0.json",
+  "title": "AlchemyBench attempt run record",
+  "description": "One immutable attempt at runs/{experiment}/{config}/{case}/{seed}/{repeat}/record.json (Implementation Spec v0.1 p.11). Missing values are null with a reason, never 0.",
+  "type": "object",
+  "required": ["schema_version", "attempt_id", "record_origin", "identity", "status", "failure_reason", "adapter", "environment", "workflow_sha256", "timing", "telemetry", "output", "validation", "metrics", "artifacts", "quality_acceptance"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "attempt_id": {"type": "string", "pattern": "^[0-9a-f]{24}$"},
+    "record_origin": {"enum": ["runner", "legacy_import"]},
+    "identity": {
+      "type": "object",
+      "required": ["experiment_id", "config_id", "case_id", "profile_id", "dataset_revision", "protocol_version", "comparison_class", "seed", "repeat"],
+      "additionalProperties": false,
+      "properties": {
+        "experiment_id": {"$ref": "#/$defs/slug"},
+        "config_id": {"$ref": "#/$defs/slug"},
+        "case_id": {"$ref": "#/$defs/slug"},
+        "profile_id": {"$ref": "#/$defs/slug"},
+        "dataset_revision": {"type": "string", "minLength": 1},
+        "protocol_version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+        "comparison_class": {"enum": ["controlled", "optimized", "native", "delivery"]},
+        "seed": {"type": "integer"},
+        "repeat": {"type": "string", "pattern": "^(\\d+|warmup-\\d+)$"}
+      }
+    },
+    "status": {"enum": ["success", "oom", "timeout", "invalid_output", "failed"]},
+    "failure_reason": {"type": ["string", "null"]},
+    "adapter": {
+      "type": "object",
+      "required": ["name", "version", "kind"],
+      "properties": {
+        "name": {"type": "string"},
+        "version": {"type": "string"},
+        "kind": {"enum": ["real", "fake", "legacy"]}
+      }
+    },
+    "environment": {
+      "type": "object",
+      "required": ["gpu", "timing_boundary", "warm_state"],
+      "properties": {
+        "gpu": {"type": ["object", "null"]},
+        "driver": {"type": ["string", "null"]},
+        "cuda": {"type": ["string", "null"]},
+        "runtime_commit": {"type": ["string", "null"]},
+        "timing_boundary": {"type": "string"},
+        "timing_boundary_note": {"type": ["string", "null"]},
+        "warm_state": {"enum": ["warmup", "warm", "cold", "unknown"]},
+        "concurrency": {"type": ["integer", "null"]},
+        "missing": {"$ref": "#/$defs/reasons"}
+      }
+    },
+    "parameters": {"type": "object"},
+    "workflow_sha256": {"$ref": "#/$defs/sha_or_null"},
+    "provenance": {"type": "object"},
+    "timing": {
+      "type": "object",
+      "required": ["elapsed_s"],
+      "properties": {
+        "submitted_at": {"type": ["string", "null"]},
+        "completed_at": {"type": ["string", "null"]},
+        "elapsed_s": {"type": ["number", "null"], "minimum": 0},
+        "stages": {"type": "object", "additionalProperties": {"type": ["number", "null"]}},
+        "missing": {"$ref": "#/$defs/reasons"},
+        "disputed_values": {
+          "type": "array",
+          "items": {"type": "object", "required": ["value", "source"], "properties": {"value": {"type": "number"}, "source": {"type": "string"}}}
+        }
+      },
+      "if": {"properties": {"elapsed_s": {"type": "null"}}},
+      "then": {"required": ["missing"], "properties": {"missing": {"required": ["elapsed_s"]}}}
+    },
+    "telemetry": {
+      "type": "object",
+      "required": ["sampler"],
+      "properties": {
+        "sampler": {"type": "string"},
+        "target_interval_ms": {"type": ["number", "null"]},
+        "actual_interval_ms_median": {"type": ["number", "null"]},
+        "actual_interval_ms_max": {"type": ["number", "null"]},
+        "samples_n": {"type": ["integer", "null"]},
+        "peak_vram_gib": {"type": ["number", "null"]},
+        "gpu_energy_wh": {"type": ["number", "null"]},
+        "missing": {"$ref": "#/$defs/reasons"}
+      }
+    },
+    "output": {
+      "type": ["object", "null"],
+      "properties": {
+        "width": {"type": ["integer", "null"]},
+        "height": {"type": ["integer", "null"]},
+        "frames": {"type": ["integer", "null"]},
+        "fps": {"type": ["number", "null"]},
+        "duration_s": {"type": ["number", "null"]},
+        "timebase": {"type": ["string", "null"]},
+        "has_audio": {"type": ["boolean", "null"]},
+        "video_artifact": {"type": ["string", "null"]},
+        "missing": {"$ref": "#/$defs/reasons"}
+      }
+    },
+    "validation": {
+      "type": "object",
+      "required": ["method", "ok"],
+      "properties": {
+        "method": {"type": "string"},
+        "ok": {"type": ["boolean", "null"]},
+        "decoded_frames": {"type": ["integer", "null"]},
+        "errors": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "metrics": {"type": "array", "items": {"$ref": "#/$defs/metric"}},
+    "artifacts": {"type": "array", "items": {"$ref": "#/$defs/artifact"}},
+    "quality_acceptance": {"enum": ["pass", "fail", "not_evaluated"]},
+    "source": {"type": "object"},
+    "notes": {"type": "array", "items": {"type": "string"}}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"const": "success"}, "record_origin": {"const": "runner"}}},
+      "then": {
+        "properties": {
+          "output": {
+            "type": "object",
+            "required": ["width", "height", "frames", "fps", "duration_s", "video_artifact"],
+            "properties": {
+              "width": {"type": "integer"}, "height": {"type": "integer"}, "frames": {"type": "integer"},
+              "fps": {"type": "number"}, "duration_s": {"type": "number"}, "video_artifact": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {"properties": {"status": {"not": {"const": "success"}}}},
+      "then": {"properties": {"failure_reason": {"type": "string", "minLength": 1}, "quality_acceptance": {"const": "fail"}}}
+    }
+  ],
+  "$defs": {
+    "slug": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"},
+    "sha_or_null": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+    "reasons": {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}},
+    "metric": {
+      "type": "object",
+      "required": ["name", "value", "unit", "evaluator", "evaluator_revision", "missing_reason"],
+      "properties": {
+        "name": {"type": "string"},
+        "value": {"type": ["number", "null"]},
+        "unit": {"type": ["string", "null"]},
+        "evaluator": {"type": "string"},
+        "evaluator_revision": {"type": ["string", "null"]},
+        "missing_reason": {"type": ["string", "null"]},
+        "direction": {"type": ["string", "null"]},
+        "range": {"type": ["array", "null"]}
+      },
+      "if": {"properties": {"value": {"type": "null"}}},
+      "then": {"properties": {"missing_reason": {"type": "string", "minLength": 1}}}
+    },
+    "artifact": {
+      "type": "object",
+      "required": ["kind", "uri", "sha256"],
+      "properties": {
+        "kind": {"enum": ["video", "log", "workflow", "telemetry", "validation", "qa", "raw_evaluation", "input"]},
+        "uri": {"type": "string"},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "bytes": {"type": "integer"}
+      }
+    }
+  }
+}

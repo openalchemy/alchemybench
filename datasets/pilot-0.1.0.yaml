@@ -1,0 +1,21 @@
+# Pilot golden dataset index (spec p.5). STATUS: assets pending.
+# No licensed case media, prompts or rights confirmations are in this repository.
+# The team must supply each manifest (schemas/case.schema.json) before any formal run.
+dataset_revision: pilot-0.1.0
+status: assets_pending
+cases:
+  - {id: T01, track: t2v, behaviour: walking, manifest: null}
+  - {id: T02, track: t2v, behaviour: cup interaction, manifest: null}
+  - {id: T03, track: t2v, behaviour: animation style, manifest: null}
+  - {id: T04, track: t2v, behaviour: specified camera move, manifest: null}
+  - {id: I01, track: i2v, behaviour: live-action head turn, manifest: null}
+  - {id: I02, track: i2v, behaviour: anime smile, manifest: null}
+  - {id: I03, track: i2v, behaviour: two-person appearance, manifest: null}
+  - {id: I04, track: i2v, behaviour: full-body motion, manifest: null}
+  - {id: A01, track: a2v-speech, behaviour: Japanese speech, manifest: null}
+  - {id: A02, track: a2v-speech, behaviour: English speech, manifest: null}
+  - {id: A03, track: a2v-song, behaviour: solo singing, manifest: null}
+  - {id: A04, track: a2v-song, behaviour: duet singing, manifest: null}
+overlays:   # same assets, separate long profile; NOT additional independent cases
+  - {id: A03-long, base_case: A03, profile_id: long-delivery-576p24-60s-v1, manifest: null}
+  - {id: A04-long, base_case: A04, profile_id: long-delivery-576p24-60s-v1, manifest: null}

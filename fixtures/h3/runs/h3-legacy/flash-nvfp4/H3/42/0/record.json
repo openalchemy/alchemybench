@@ -1,0 +1,128 @@
+{
+  "schema_version": "0.1.0",
+  "attempt_id": "fe7392f912c585c0d46fc9ce",
+  "record_origin": "legacy_import",
+  "identity": {
+    "experiment_id": "h3-legacy",
+    "config_id": "flash-nvfp4",
+    "case_id": "H3",
+    "profile_id": "legacy-h3-576x1024-24fps-1433f-v1",
+    "dataset_revision": "legacy-h3-1",
+    "protocol_version": "0.1.0",
+    "comparison_class": "optimized",
+    "seed": 42,
+    "repeat": "0"
+  },
+  "status": "success",
+  "failure_reason": null,
+  "adapter": {
+    "name": "legacy-import",
+    "version": "0.1.0",
+    "kind": "legacy"
+  },
+  "environment": {
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 5090",
+      "count": 1
+    },
+    "driver": null,
+    "cuda": null,
+    "runtime_commit": null,
+    "timing_boundary": "legacy_reported",
+    "timing_boundary_note": "generation and final video output, including stitching for Flash; queue time excluded; one run per configuration",
+    "warm_state": "warm",
+    "concurrency": 1,
+    "missing": {
+      "driver": "not recorded with the legacy run",
+      "cuda": "not recorded with the legacy run",
+      "runtime_commit": "not recorded with the legacy run"
+    }
+  },
+  "parameters": {
+    "runtime": "comfyui-hyperflow-flash",
+    "mode": "FL2VA",
+    "steps": 6,
+    "transformer": "nvfp4-w4a4-community",
+    "attention": "sol-attn",
+    "vae": "fp16-video-vae",
+    "segments": 4
+  },
+  "workflow_sha256": null,
+  "provenance": {
+    "plan_sha256": "075c32c8c6e3a4b33926278b3b1930dd1a3913b2abaa99b4678c1e773578df78",
+    "reported_values_sha256": "7851691d8c3c25cf8a39cd454ad8ce420d3118731e3bc989b562290bf2d587b9"
+  },
+  "timing": {
+    "submitted_at": null,
+    "completed_at": null,
+    "elapsed_s": 355.99,
+    "stages": {
+      "queue_s": null,
+      "load_s": null,
+      "inference_s": null,
+      "postprocess_s": null
+    },
+    "missing": {
+      "submitted_at": "not recorded with the legacy run",
+      "completed_at": "not recorded with the legacy run",
+      "queue_s": "excluded from the reported boundary",
+      "load_s": "not recorded with the legacy run",
+      "inference_s": "not recorded with the legacy run",
+      "postprocess_s": "not recorded with the legacy run"
+    }
+  },
+  "telemetry": {
+    "sampler": "legacy_reported",
+    "target_interval_ms": null,
+    "actual_interval_ms_median": null,
+    "actual_interval_ms_max": null,
+    "samples_n": null,
+    "peak_vram_gib": 31.35,
+    "gpu_energy_wh": null,
+    "missing": {
+      "target_interval_ms": "not recorded with the legacy run",
+      "actual_interval_ms_median": "not recorded with the legacy run",
+      "actual_interval_ms_max": "not recorded with the legacy run",
+      "samples_n": "not recorded with the legacy run",
+      "gpu_energy_wh": "power was not reported"
+    }
+  },
+  "output": {
+    "width": 576,
+    "height": 1024,
+    "frames": 1433,
+    "fps": 24,
+    "duration_s": 59.708333,
+    "timebase": null,
+    "has_audio": null,
+    "video_artifact": null,
+    "missing": {
+      "timebase": "not recorded with the legacy run",
+      "has_audio": "not recorded with the legacy run",
+      "video_artifact": "output media not attached to the legacy run"
+    }
+  },
+  "validation": {
+    "method": "not_available_legacy",
+    "ok": null,
+    "decoded_frames": null,
+    "errors": [
+      "output was not decoded or probed by alchemybench"
+    ]
+  },
+  "metrics": [],
+  "artifacts": [],
+  "quality_acceptance": "not_evaluated",
+  "source": {
+    "repository": "https://github.com/openalchemy/website",
+    "commit": "efef8c8",
+    "path": "app/[locale]/lab/[slug]/page.tsx",
+    "symbol": "H3_BENCHMARK_RUNS",
+    "article": "https://openalchemy.io/en/lab/hyperflow-flash-nvfp4-tela-rtx-5090",
+    "article_date": "2026-12-06",
+    "peak_vram_note": "highest observed whole-GPU memory usage (sampling interval not recorded)"
+  },
+  "notes": [
+    "LEGACY IMPORT: values copied from the published article; not re-measured by alchemybench."
+  ]
+}

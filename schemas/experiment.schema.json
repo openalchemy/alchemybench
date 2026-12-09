@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openalchemy.io/schemas/alchemybench/experiment-0.1.0.json",
+  "title": "AlchemyBench frozen experiment plan",
+  "type": "object",
+  "required": ["experiment_id", "protocol_version", "dataset_revision", "comparison_class", "publication_target", "hypothesis", "frozen", "execution", "profile_id", "configs", "baseline_config", "cases", "seeds", "repeats", "timing_boundary", "metrics", "evaluators", "budget", "exclusions", "amendments"],
+  "properties": {
+    "experiment_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"},
+    "protocol_version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "dataset_revision": {"type": "string"},
+    "comparison_class": {"enum": ["controlled", "optimized", "native", "delivery"]},
+    "publication_target": {"enum": ["none", "experiment", "review", "benchmark", "research"]},
+    "reader_question": {"type": ["string", "null"]},
+    "editorial_owner": {"type": ["string", "null"]},
+    "hypothesis": {"type": "string", "minLength": 1},
+    "frozen": {"type": "boolean"},
+    "frozen_at": {"type": ["string", "null"]},
+    "record_origin": {"enum": ["runner", "legacy_import"]},
+    "execution": {
+      "type": "object", "required": ["adapter"],
+      "properties": {"adapter": {"enum": ["comfyui", "fake", "legacy"]}, "timeout_s": {"type": "number"}, "order": {"type": "object"}}
+    },
+    "profile_id": {"type": "string"},
+    "configs": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["id", "parameters"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"},
+          "label": {"type": "string"},
+          "profile_id": {"type": "string"},
+          "workflow": {"type": ["string", "null"]},
+          "workflow_sha256": {"type": ["string", "null"]},
+          "parameters": {"type": "object"},
+          "adapter_options": {"type": "object"}
+        }
+      }
+    },
+    "baseline_config": {"type": "string"},
+    "comparisons": {"type": "array", "items": {"type": "object", "required": ["baseline", "candidate"]}},
+    "cases": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["id", "manifest"]}},
+    "seeds": {"type": "array", "minItems": 1, "items": {"type": "integer"}},
+    "repeats": {
+      "type": "object", "required": ["warmup", "measured", "quality_repeat"],
+      "properties": {"warmup": {"type": "integer", "minimum": 0}, "measured": {"type": "integer", "minimum": 1}, "quality_repeat": {"type": "integer", "minimum": 0}}
+    },
+    "timing_boundary": {"type": "string"},
+    "metrics": {"type": "object"},
+    "evaluators": {"type": "object"},
+    "budget": {"type": "object"},
+    "exclusions": {"type": "array"},
+    "amendments": {"type": "array"},
+    "disclosures": {"type": "array"}
+  }
+}

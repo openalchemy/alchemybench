@@ -1,0 +1,1706 @@
+{
+  "result_schema_version": "0.1.0",
+  "aggregator_revision": "0.1.0",
+  "generated_at": "2026-12-09T01:52:17.758Z",
+  "experiment_id": "h3-legacy",
+  "plan_sha256": "075c32c8c6e3a4b33926278b3b1930dd1a3913b2abaa99b4678c1e773578df78",
+  "bundle_sha256": "4c354ff2edf71c3a31a28359be8b9f6a96acfd743282a5171621ebc64496e9c7",
+  "runs_dir": "runs/h3-legacy",
+  "comparison_key": {
+    "protocol_version": "0.1.0",
+    "dataset_revision": "legacy-h3-1",
+    "comparison_class": "optimized",
+    "timing_boundary": "legacy_reported",
+    "evaluators": {}
+  },
+  "publication_target": "experiment",
+  "coverage": {
+    "expected_attempts": 6,
+    "present_attempts": 6,
+    "unattempted": []
+  },
+  "configs": {
+    "flash-int8": {
+      "label": "Flash INT8 6",
+      "profile_id": "legacy-h3-576x1024-24fps-1433f-v1",
+      "adapter_kinds": [
+        "legacy"
+      ],
+      "measured_attempts_n": 1,
+      "expected_measured_n": 1,
+      "valid_n": 0,
+      "failure_n": 0,
+      "failures_by_status": {},
+      "unattempted_n": 0,
+      "success_without_timing_n": 1,
+      "elapsed_s": {
+        "n": 0,
+        "median": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "min": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "max": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        }
+      },
+      "rtf": {
+        "n": 0,
+        "median": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "min": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "max": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        }
+      },
+      "render_fps": {
+        "n": 0,
+        "median": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "min": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "max": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "no valid timed attempts; disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        }
+      },
+      "peak_vram_gib": {
+        "n": 1,
+        "median": {
+          "value": 31.27,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 31.27,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 31.27,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "gpu_energy_wh": {
+        "n": 0,
+        "median": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "min": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "max": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        }
+      },
+      "par": {
+        "attempted_n": 1,
+        "unattempted_n": 0,
+        "accepted_n": 0,
+        "failed_n": 0,
+        "not_evaluated_n": 1,
+        "value": null,
+        "missing_reason": "1 of 1 attempted quality outputs have no QA verdict"
+      },
+      "cum_gpu_only": {
+        "value": null,
+        "missing_reason": "no GPU-hour price declared in plan budget (gpu_hour_price)",
+        "accepted_minutes": 0,
+        "currency": null
+      },
+      "quality": {
+        "_all": {
+          "value": null,
+          "missing_reason": "no evaluation results recorded for the quality repeat"
+        }
+      },
+      "disputed": [
+        {
+          "case_id": "H3",
+          "seed": 42,
+          "repeat": "0",
+          "reason": "disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)",
+          "candidates": [
+            {
+              "value": 380.06,
+              "source": "website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving"
+            },
+            {
+              "value": 379.93,
+              "source": "Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured"
+            }
+          ]
+        }
+      ]
+    },
+    "flash-nvfp4": {
+      "label": "Flash NVFP4 6",
+      "profile_id": "legacy-h3-576x1024-24fps-1433f-v1",
+      "adapter_kinds": [
+        "legacy"
+      ],
+      "measured_attempts_n": 1,
+      "expected_measured_n": 1,
+      "valid_n": 1,
+      "failure_n": 0,
+      "failures_by_status": {},
+      "unattempted_n": 0,
+      "success_without_timing_n": 0,
+      "elapsed_s": {
+        "n": 1,
+        "median": {
+          "value": 355.99,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 355.99,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 355.99,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "rtf": {
+        "n": 1,
+        "median": {
+          "value": 5.962149,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 5.962149,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 5.962149,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "render_fps": {
+        "n": 1,
+        "median": {
+          "value": 4.025394,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 4.025394,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 4.025394,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "peak_vram_gib": {
+        "n": 1,
+        "median": {
+          "value": 31.35,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 31.35,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 31.35,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "gpu_energy_wh": {
+        "n": 0,
+        "median": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "min": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "max": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        }
+      },
+      "par": {
+        "attempted_n": 1,
+        "unattempted_n": 0,
+        "accepted_n": 0,
+        "failed_n": 0,
+        "not_evaluated_n": 1,
+        "value": null,
+        "missing_reason": "1 of 1 attempted quality outputs have no QA verdict"
+      },
+      "cum_gpu_only": {
+        "value": null,
+        "missing_reason": "no GPU-hour price declared in plan budget (gpu_hour_price)",
+        "accepted_minutes": 0,
+        "currency": null
+      },
+      "quality": {
+        "_all": {
+          "value": null,
+          "missing_reason": "no evaluation results recorded for the quality repeat"
+        }
+      }
+    },
+    "tela-t8-fp4": {
+      "label": "Tela Turbo 8 / FP4",
+      "profile_id": "legacy-h3-576x1024-24fps-1433f-v1",
+      "adapter_kinds": [
+        "legacy"
+      ],
+      "measured_attempts_n": 1,
+      "expected_measured_n": 1,
+      "valid_n": 1,
+      "failure_n": 0,
+      "failures_by_status": {},
+      "unattempted_n": 0,
+      "success_without_timing_n": 0,
+      "elapsed_s": {
+        "n": 1,
+        "median": {
+          "value": 306.38,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 306.38,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 306.38,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "rtf": {
+        "n": 1,
+        "median": {
+          "value": 5.131277,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 5.131277,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 5.131277,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "render_fps": {
+        "n": 1,
+        "median": {
+          "value": 4.677198,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 4.677198,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 4.677198,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "peak_vram_gib": {
+        "n": 1,
+        "median": {
+          "value": 26.28,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 26.28,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 26.28,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "gpu_energy_wh": {
+        "n": 0,
+        "median": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "min": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "max": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        }
+      },
+      "par": {
+        "attempted_n": 1,
+        "unattempted_n": 0,
+        "accepted_n": 0,
+        "failed_n": 0,
+        "not_evaluated_n": 1,
+        "value": null,
+        "missing_reason": "1 of 1 attempted quality outputs have no QA verdict"
+      },
+      "cum_gpu_only": {
+        "value": null,
+        "missing_reason": "no GPU-hour price declared in plan budget (gpu_hour_price)",
+        "accepted_minutes": 0,
+        "currency": null
+      },
+      "quality": {
+        "_all": {
+          "value": null,
+          "missing_reason": "no evaluation results recorded for the quality repeat"
+        }
+      }
+    },
+    "tela-t8-a8": {
+      "label": "Tela Turbo 8 / A8",
+      "profile_id": "legacy-h3-576x1024-24fps-1433f-v1",
+      "adapter_kinds": [
+        "legacy"
+      ],
+      "measured_attempts_n": 1,
+      "expected_measured_n": 1,
+      "valid_n": 1,
+      "failure_n": 0,
+      "failures_by_status": {},
+      "unattempted_n": 0,
+      "success_without_timing_n": 0,
+      "elapsed_s": {
+        "n": 1,
+        "median": {
+          "value": 475.91,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 475.91,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 475.91,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "rtf": {
+        "n": 1,
+        "median": {
+          "value": 7.970579,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 7.970579,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 7.970579,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "render_fps": {
+        "n": 1,
+        "median": {
+          "value": 3.011074,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 3.011074,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 3.011074,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "peak_vram_gib": {
+        "n": 1,
+        "median": {
+          "value": 26.28,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 26.28,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 26.28,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "gpu_energy_wh": {
+        "n": 0,
+        "median": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "min": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "max": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        }
+      },
+      "par": {
+        "attempted_n": 1,
+        "unattempted_n": 0,
+        "accepted_n": 0,
+        "failed_n": 0,
+        "not_evaluated_n": 1,
+        "value": null,
+        "missing_reason": "1 of 1 attempted quality outputs have no QA verdict"
+      },
+      "cum_gpu_only": {
+        "value": null,
+        "missing_reason": "no GPU-hour price declared in plan budget (gpu_hour_price)",
+        "accepted_minutes": 0,
+        "currency": null
+      },
+      "quality": {
+        "_all": {
+          "value": null,
+          "missing_reason": "no evaluation results recorded for the quality repeat"
+        }
+      }
+    },
+    "tela-b15-auto": {
+      "label": "Tela Base 15 / Auto",
+      "profile_id": "legacy-h3-576x1024-24fps-1433f-v1",
+      "adapter_kinds": [
+        "legacy"
+      ],
+      "measured_attempts_n": 1,
+      "expected_measured_n": 1,
+      "valid_n": 1,
+      "failure_n": 0,
+      "failures_by_status": {},
+      "unattempted_n": 0,
+      "success_without_timing_n": 0,
+      "elapsed_s": {
+        "n": 1,
+        "median": {
+          "value": 445.84,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 445.84,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 445.84,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "rtf": {
+        "n": 1,
+        "median": {
+          "value": 7.466964,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 7.466964,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 7.466964,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "render_fps": {
+        "n": 1,
+        "median": {
+          "value": 3.214158,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 3.214158,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 3.214158,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "peak_vram_gib": {
+        "n": 1,
+        "median": {
+          "value": 24.55,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 24.55,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 24.55,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "gpu_energy_wh": {
+        "n": 0,
+        "median": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "min": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "max": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        }
+      },
+      "par": {
+        "attempted_n": 1,
+        "unattempted_n": 0,
+        "accepted_n": 0,
+        "failed_n": 0,
+        "not_evaluated_n": 1,
+        "value": null,
+        "missing_reason": "1 of 1 attempted quality outputs have no QA verdict"
+      },
+      "cum_gpu_only": {
+        "value": null,
+        "missing_reason": "no GPU-hour price declared in plan budget (gpu_hour_price)",
+        "accepted_minutes": 0,
+        "currency": null
+      },
+      "quality": {
+        "_all": {
+          "value": null,
+          "missing_reason": "no evaluation results recorded for the quality repeat"
+        }
+      }
+    },
+    "tela-b15-v3": {
+      "label": "Tela Base 15 / V3",
+      "profile_id": "legacy-h3-576x1024-24fps-1433f-v1",
+      "adapter_kinds": [
+        "legacy"
+      ],
+      "measured_attempts_n": 1,
+      "expected_measured_n": 1,
+      "valid_n": 1,
+      "failure_n": 0,
+      "failures_by_status": {},
+      "unattempted_n": 0,
+      "success_without_timing_n": 0,
+      "elapsed_s": {
+        "n": 1,
+        "median": {
+          "value": 446.07,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 446.07,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 446.07,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "rtf": {
+        "n": 1,
+        "median": {
+          "value": 7.470817,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 7.470817,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 7.470817,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "render_fps": {
+        "n": 1,
+        "median": {
+          "value": 3.2125,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 3.2125,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 3.2125,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "peak_vram_gib": {
+        "n": 1,
+        "median": {
+          "value": 24.55,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 24.55,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 24.55,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "gpu_energy_wh": {
+        "n": 0,
+        "median": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "min": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "max": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "no GPU energy observations"
+        }
+      },
+      "par": {
+        "attempted_n": 1,
+        "unattempted_n": 0,
+        "accepted_n": 0,
+        "failed_n": 0,
+        "not_evaluated_n": 1,
+        "value": null,
+        "missing_reason": "1 of 1 attempted quality outputs have no QA verdict"
+      },
+      "cum_gpu_only": {
+        "value": null,
+        "missing_reason": "no GPU-hour price declared in plan budget (gpu_hour_price)",
+        "accepted_minutes": 0,
+        "currency": null
+      },
+      "quality": {
+        "_all": {
+          "value": null,
+          "missing_reason": "no evaluation results recorded for the quality repeat"
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "baseline": "flash-int8",
+      "candidate": "flash-nvfp4",
+      "note": "per the article only the transformer checkpoint changed (INT8 ConvRot -> community NVFP4 W4A4)",
+      "pair_key": [
+        "case_id",
+        "seed",
+        "profile_id"
+      ],
+      "pairs_expected": 1,
+      "pairs_valid": 0,
+      "pairs": [
+        {
+          "case_id": "H3",
+          "seed": 42,
+          "profile_id": "legacy-h3-576x1024-24fps-1433f-v1",
+          "baseline_elapsed_s": null,
+          "candidate_elapsed_s": 355.99,
+          "latency_reduction": {
+            "value": null,
+            "missing_reason": "baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+          },
+          "speedup": {
+            "value": null,
+            "missing_reason": "baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+          }
+        }
+      ],
+      "latency_reduction": {
+        "n": 0,
+        "median": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "min": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "max": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        }
+      },
+      "speedup": {
+        "n": 0,
+        "median": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "min": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "max": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "no valid pairs: baseline: disputed: 380.06 s (website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving) vs 379.93 s (Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured)"
+        }
+      }
+    },
+    {
+      "baseline": "flash-nvfp4",
+      "candidate": "tela-t8-fp4",
+      "note": "different runtime and workflow: optimized comparison, not one factor",
+      "pair_key": [
+        "case_id",
+        "seed",
+        "profile_id"
+      ],
+      "pairs_expected": 1,
+      "pairs_valid": 1,
+      "pairs": [
+        {
+          "case_id": "H3",
+          "seed": 42,
+          "profile_id": "legacy-h3-576x1024-24fps-1433f-v1",
+          "baseline_elapsed_s": 355.99,
+          "candidate_elapsed_s": 306.38,
+          "latency_reduction": {
+            "value": 0.139358,
+            "missing_reason": null
+          },
+          "speedup": {
+            "value": 1.161923,
+            "missing_reason": null
+          }
+        }
+      ],
+      "latency_reduction": {
+        "n": 1,
+        "median": {
+          "value": 0.139358,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 0.139358,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 0.139358,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "speedup": {
+        "n": 1,
+        "median": {
+          "value": 1.161923,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 1.161923,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 1.161923,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      }
+    },
+    {
+      "baseline": "tela-t8-fp4",
+      "candidate": "tela-t8-a8",
+      "note": "same 4-bit weights; activations/attention FP4 vs A8/FP8",
+      "pair_key": [
+        "case_id",
+        "seed",
+        "profile_id"
+      ],
+      "pairs_expected": 1,
+      "pairs_valid": 1,
+      "pairs": [
+        {
+          "case_id": "H3",
+          "seed": 42,
+          "profile_id": "legacy-h3-576x1024-24fps-1433f-v1",
+          "baseline_elapsed_s": 306.38,
+          "candidate_elapsed_s": 475.91,
+          "latency_reduction": {
+            "value": -0.553332,
+            "missing_reason": null
+          },
+          "speedup": {
+            "value": 0.643777,
+            "missing_reason": null
+          }
+        }
+      ],
+      "latency_reduction": {
+        "n": 1,
+        "median": {
+          "value": -0.553332,
+          "missing_reason": null
+        },
+        "min": {
+          "value": -0.553332,
+          "missing_reason": null
+        },
+        "max": {
+          "value": -0.553332,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "speedup": {
+        "n": 1,
+        "median": {
+          "value": 0.643777,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 0.643777,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 0.643777,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      }
+    },
+    {
+      "baseline": "tela-b15-auto",
+      "candidate": "tela-b15-v3",
+      "note": "sigma schedule Auto vs V3",
+      "pair_key": [
+        "case_id",
+        "seed",
+        "profile_id"
+      ],
+      "pairs_expected": 1,
+      "pairs_valid": 1,
+      "pairs": [
+        {
+          "case_id": "H3",
+          "seed": 42,
+          "profile_id": "legacy-h3-576x1024-24fps-1433f-v1",
+          "baseline_elapsed_s": 445.84,
+          "candidate_elapsed_s": 446.07,
+          "latency_reduction": {
+            "value": -0.000516,
+            "missing_reason": null
+          },
+          "speedup": {
+            "value": 0.999484,
+            "missing_reason": null
+          }
+        }
+      ],
+      "latency_reduction": {
+        "n": 1,
+        "median": {
+          "value": -0.000516,
+          "missing_reason": null
+        },
+        "min": {
+          "value": -0.000516,
+          "missing_reason": null
+        },
+        "max": {
+          "value": -0.000516,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      },
+      "speedup": {
+        "n": 1,
+        "median": {
+          "value": 0.999484,
+          "missing_reason": null
+        },
+        "min": {
+          "value": 0.999484,
+          "missing_reason": null
+        },
+        "max": {
+          "value": 0.999484,
+          "missing_reason": null
+        },
+        "range": {
+          "value": null,
+          "missing_reason": "n=1: range undefined"
+        },
+        "q1": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "q3": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "iqr": {
+          "value": null,
+          "missing_reason": "n=1: IQR needs at least 3 observations"
+        },
+        "p95": {
+          "value": null,
+          "missing_reason": "n=1: tail latency needs at least 100 observed requests"
+        }
+      }
+    }
+  ],
+  "caveats": [
+    "Contains legacy-imported values reported before this bench existed; no attempt artifacts attached.",
+    "optimized comparison: differences cannot be attributed to a single factor.",
+    "Limited sample (1 case(s) x 1 seed(s)): experiment at most, not a review.",
+    "1 measured repeat(s) per case/seed: no run-to-run variance estimate."
+  ]
+}

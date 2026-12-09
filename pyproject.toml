@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alchemybench"
+version = "0.1.0"
+description = "OpenAlchemy Video Test Bench: frozen plans, adapters, telemetry, aggregation and audit"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6", "jsonschema>=4.18"]
+
+[project.optional-dependencies]
+nvml = ["nvidia-ml-py>=12"]
+test = ["pytest>=7"]
+
+[project.scripts]
+lab = "lab.cli:main"
+
+[tool.setuptools]
+packages = ["lab", "adapters", "evaluators", "telemetry"]
+
+[tool.setuptools.package-data]
+evaluators = ["*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

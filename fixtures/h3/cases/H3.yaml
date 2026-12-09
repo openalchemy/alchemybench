@@ -1,0 +1,37 @@
+# LEGACY case: the pre-existing H3 singing scene behind
+# openalchemy.io/en/lab/hyperflow-flash-nvfp4-tela-rtx-5090 (website main efef8c8).
+# Description below is taken from that published article; the media itself is NOT in
+# this repository and its hashes and rights were not recorded with the original run.
+id: H3
+track: a2v-song
+status: legacy
+asset_revision: 1
+input:
+  image_uri: null
+  audio_uri: null
+  prompt: null
+  sha256s:
+    image: null
+    audio: null
+    prompt: null
+  missing:
+    image: "2.5D image of two performers; file and sha256 not attached to the legacy run"
+    audio: "excerpt of Miya's J-pop recording 'Kokoro no Oku no Himitsu'; file and sha256 not attached"
+    prompt: "same prompt for every configuration per the article; text not attached"
+rights:
+  owner: null
+  license: null
+  consent: null
+  public_release: null
+  missing:
+    owner: "not recorded in this repository"
+    license: "not recorded in this repository"
+    consent: "not recorded in this repository"
+    public_release: "not recorded in this repository; the article shows charts only"
+requirements: {subject_count: 2, camera: fixed_frontal}
+profile_ids: [legacy-h3-576x1024-24fps-1433f-v1]
+seeds: [42]
+applicable_metrics: []
+qa_rubric: v0.1
+notes:
+  - "Legacy experiment only. Not one of the A03/A04 golden cases until re-ingested with hashes and rights."

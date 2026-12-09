@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openalchemy.io/schemas/alchemybench/case-0.1.0.json",
+  "title": "AlchemyBench case manifest (Implementation Spec v0.1 p.5)",
+  "type": "object",
+  "required": ["id", "track", "status", "asset_revision", "input", "rights", "requirements", "profile_ids", "seeds", "applicable_metrics", "qa_rubric"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"},
+    "track": {"enum": ["t2v", "i2v", "a2v-speech", "a2v-song", "long-overlay", "synthetic"]},
+    "status": {"enum": ["frozen", "synthetic", "legacy", "placeholder"]},
+    "asset_revision": {"type": "integer", "minimum": 1},
+    "base_case": {"type": ["string", "null"]},
+    "input": {
+      "type": "object",
+      "required": ["image_uri", "audio_uri", "prompt", "sha256s"],
+      "properties": {
+        "image_uri": {"type": ["string", "null"]},
+        "audio_uri": {"type": ["string", "null"]},
+        "prompt": {"type": ["string", "null"]},
+        "sha256s": {"type": "object", "additionalProperties": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}},
+        "missing": {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}}
+      }
+    },
+    "rights": {
+      "type": "object",
+      "required": ["owner", "license", "consent", "public_release"],
+      "properties": {
+        "owner": {"type": ["string", "null"]},
+        "license": {"type": ["string", "null"]},
+        "consent": {"type": ["string", "boolean", "null"]},
+        "public_release": {"type": ["boolean", "null"]},
+        "missing": {"type": "object", "additionalProperties": {"type": "string"}}
+      }
+    },
+    "requirements": {"type": "object"},
+    "profile_ids": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "seeds": {"type": "array", "items": {"type": "integer"}, "minItems": 1},
+    "applicable_metrics": {"type": "array", "items": {"type": "string"}},
+    "qa_rubric": {"type": "string"},
+    "notes": {"type": "array", "items": {"type": "string"}}
+  },
+  "allOf": [
+    {"if": {"properties": {"status": {"const": "frozen"}}},
+     "then": {"properties": {
+       "input": {"properties": {"sha256s": {"additionalProperties": {"type": "string"}, "minProperties": 1}}},
+       "rights": {"properties": {"owner": {"type": "string"}, "license": {"type": "string"}}}}}}
+  ]
+}

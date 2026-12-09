@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openalchemy.io/schemas/alchemybench/profile-0.1.0.json",
+  "title": "AlchemyBench output profile (Implementation Spec v0.1 p.4)",
+  "type": "object",
+  "required": ["id", "kind", "status", "width", "height", "fps", "frames", "duration_s", "tolerance"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^((short|long)-(delivery|portrait)-[0-9a-z]+-[0-9]+s-v[0-9]+|native-[a-z0-9.-]+|legacy-[a-z0-9.-]+)$"},
+    "kind": {"enum": ["delivery", "native", "legacy"]},
+    "status": {"enum": ["active", "example", "legacy", "retired"]},
+    "width": {"type": ["integer", "null"], "minimum": 1},
+    "height": {"type": ["integer", "null"], "minimum": 1},
+    "fps": {"type": "number", "exclusiveMinimum": 0},
+    "frames": {"type": "integer", "minimum": 1},
+    "duration_s": {"type": "number", "exclusiveMinimum": 0},
+    "orientation": {"type": "string"},
+    "description": {"type": "string"},
+    "missing": {"type": "object", "additionalProperties": {"type": "string"}},
+    "tolerance": {"type": "object", "required": ["frames", "duration_s"]},
+    "audio": {"enum": ["required", "optional", "none"]},
+    "conversion": {"type": ["object", "null"]}
+  }
+}

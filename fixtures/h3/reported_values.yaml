@@ -1,0 +1,27 @@
+# Reported values, copied verbatim from the published article. Nothing here was measured
+# by alchemybench. Source: openalchemy/website main efef8c8, app/[locale]/lab/[slug]/page.tsx
+source:
+  repository: https://github.com/openalchemy/website
+  commit: efef8c8
+  path: "app/[locale]/lab/[slug]/page.tsx"
+  symbol: H3_BENCHMARK_RUNS
+  article: https://openalchemy.io/en/lab/hyperflow-flash-nvfp4-tela-rtx-5090
+  article_date: "2026-12-06"
+environment:
+  gpu: {name: NVIDIA GeForce RTX 5090, count: 1}
+  warm_state: warm          # "with the runtimes already started"
+  timing_boundary_note: "generation and final video output, including stitching for Flash; queue time excluded; one run per configuration"
+  peak_vram_note: "highest observed whole-GPU memory usage (sampling interval not recorded)"
+output: {width: 576, height: 1024, frames: 1433, fps: 24}
+runs:
+  tela-t8-fp4: {elapsed_s: 306.38, peak_vram_gib: 26.28}
+  flash-nvfp4: {elapsed_s: 355.99, peak_vram_gib: 31.35}
+  flash-int8:
+    elapsed_s: null
+    disputed:
+      - {value: 380.06, source: "website main efef8c8 H3_BENCHMARK_RUNS; consistent with the article's '24.07 seconds' saving"}
+      - {value: 379.93, source: "Implementation Spec v0.1 p.9, marked as reconstructed (反推), not independently measured"}
+    peak_vram_gib: 31.27
+  tela-b15-auto: {elapsed_s: 445.84, peak_vram_gib: 24.55}
+  tela-b15-v3: {elapsed_s: 446.07, peak_vram_gib: 24.55}
+  tela-t8-a8: {elapsed_s: 475.91, peak_vram_gib: 26.28}

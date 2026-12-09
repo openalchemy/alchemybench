@@ -1,0 +1,21 @@
+# SYNTHETIC case for CI / fake-adapter runs only. Not part of the golden dataset.
+id: SYN02
+track: synthetic
+status: synthetic
+asset_revision: 1
+input:
+  image_uri: null
+  audio_uri: null
+  prompt: "SYNTHETIC TEST PROMPT 2: a paper cup slides left to right, slow dolly-in."
+  sha256s:
+    prompt: acb9f6a9f0964bc2ca9a8a4a800eb689061b991665759291d7934ae32757ca5e
+rights:
+  owner: OpenAlchemy (synthetic text written for this repository)
+  license: CC0-1.0
+  consent: not applicable (no people, no third-party media)
+  public_release: true
+requirements: {subject_count: 1, camera: fixed_frontal}
+profile_ids: [short-delivery-720p24-5s-v1]
+seeds: [42, 123, 2026]
+applicable_metrics: [subject_consistency, background_consistency, motion_smoothness, dynamic_degree, aesthetic_quality, imaging_quality]
+qa_rubric: v0.1

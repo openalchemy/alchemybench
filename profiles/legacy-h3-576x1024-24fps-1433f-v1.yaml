@@ -1,0 +1,17 @@
+# Exact profile for the pre-existing H3 singing clip (spec p.4, p.9).
+# Values as published on openalchemy.io/en/lab/hyperflow-flash-nvfp4-tela-rtx-5090
+# (website main efef8c8): 1,433 frames at 576 x 1024, 24 fps.
+# 1433 / 24 = 59.708 s. It must NOT be presented as the 1440-frame / 60 s long profile.
+id: legacy-h3-576x1024-24fps-1433f-v1
+kind: legacy
+status: legacy
+width: 576
+height: 1024
+fps: 24
+frames: 1433
+duration_s: 59.708333
+orientation: portrait
+description: "Legacy H3 long singing clip (two performers, frontal two-shot); legacy experiment only."
+tolerance: {frames: 0, duration_s: 0.05}
+audio: required
+conversion: null

@@ -1,0 +1,21 @@
+# Pin for the VBench custom_input evaluator (spec p.3, p.6; skill step 4).
+# STATUS: NOT PINNED. VBench is not installed in this repository's environment and no
+# upstream commit or weight hashes have been verified. Until every field marked
+# "required" below is filled from an inspected install, `lab evaluate` records
+# every metric as null with a reason. It never produces a score.
+evaluator: vbench-custom
+upstream: https://github.com/Vchitect/VBench
+naming: "OpenAlchemy / VBench custom (NOT an official VBench benchmark result)"
+mode: custom_input
+commit: null            # required: upstream git commit of the installed package
+package_version: null   # required: `pip show vbench` at that commit
+weights: {}             # required: {name: sha256} for every downloaded checkpoint
+cli_help_sha256: null   # required: sha256 of `vbench evaluate --help` output at the pinned revision
+device: null
+dimensions:             # raw values only; no 0-100 rescaling, no weighted total
+  subject_consistency: {direction: higher_is_more_consistent}
+  background_consistency: {direction: higher_is_more_stable, note: "intended camera motion should not be penalised mechanically"}
+  motion_smoothness: {direction: higher_is_smoother, note: "smooth is not the same as correct"}
+  dynamic_degree: {direction: descriptive, note: "not higher-is-better"}
+  aesthetic_quality: {direction: higher_is_better_estimate, note: "domain bias"}
+  imaging_quality: {direction: higher_is_better_estimate}
